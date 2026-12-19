@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juego de memoria · El paseo de la Loca María</title>
+  <link rel="icon" href="imagenes/libro.svg">
+  <link rel="stylesheet" href="memoria.css">
+</head>
+<body data-juego="juego3">
+  <div class="contenedor">
+    <header>
+      <button type="button" id="sonido" title="Desactivar sonido" aria-label="Desactivar sonido">🔊</button>
+      <h1>El paseo de la Loca María</h1>
+      <p>Destapa dos cartas y encuentra las seis parejas.</p>
+    </header>
+    <div id="estrellas" aria-label="Parejas encontradas"></div>
+    <main id="tablero" aria-label="Cartas de memoria"></main>
+    <div class="barra">
+      <div id="mensaje" role="status"></div>
+      <button type="button" id="reiniciar">Mezclar de nuevo</button>
+    </div>
+  </div>
+
+  <dialog aria-labelledby="victoria">
+    <span class="trofeo" aria-hidden="true">🏆</span>
+    <h2 id="victoria">¡Muy bien!</h2>
+    <p>¡Ayudaste a la Loca María a reunir todas sus flores y recuerdos del camino!</p>
+    <button type="button" id="repetir">Jugar otra vez</button>
+  </dialog>
+  <script>
+const elementosCuento = [
+  { id: 'flores', emoji: '🌸', nombre: 'Flores' },
+  { id: 'luna', emoji: '🌙', nombre: 'Luna' },
+  { id: 'pajarito', emoji: '🐦', nombre: 'Pajarito' },
+  { id: 'canasta', emoji: '🧺', nombre: 'Canasta' },
+  { id: 'farol', emoji: '🏮', nombre: 'Farol' },
+  { id: 'cancion', emoji: '🎶', nombre: 'Canción' }
+];
+
+const frasesAnimo = [
+  '¡Qué lindo! 🌸',
+  '¡Súper bien! 🎉',
+  '¡Qué buena memoria! 👏',
+  '¡Excelente pareja! ✨',
+  '¡Sigue así! 🐦'
+];
+
+const tono = 380;
+const colores = ['#ec407a', '#ffb300', '#4caf50', '#ab47bc', '#40c4ff'];
+  </script>
+  <script src="memoria.js"></script>
+</body>
+</html>

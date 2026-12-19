@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04152d">
+  <title>Raíces de Loja · Cuentos de nuestra comunidad</title>
+  <meta name="description" content="Explora cuatro cuentos de tradición oral de Loja en libros digitales, videos y juegos. Proyecto de vinculación de la Universidad Nacional de Loja.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Raíces de Loja · Cuentos de nuestra comunidad">
+  <meta property="og:description" content="Cuentos, costumbres, tradiciones y saberes para la interculturalidad en instituciones educativas.">
+  <meta property="og:image" content="imagenes/portada.webp">
+  <link rel="icon" type="image/svg+xml" href="imagenes/libro.svg">
+  <link rel="preload" href="imagenes/portada.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="estilos.css?v=3">
+</head>
+<body>
+  <script>
+    try { if (localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode'); } catch {}
+  </script>
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="simbolos" aria-hidden="true">
+    <symbol id="i-inicio" viewBox="0 0 24 24"><path d="m3 10 9-7.5 9 7.5v10a1 1 0 0 1-1 1h-5.5v-7h-5v7H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-libro" viewBox="0 0 24 24"><path d="M12 6c-3-2-6.5-2.5-10-1.5V19c3.5-1 7-.5 10 1.5 3-2 6.5-2.5 10-1.5V4.5C18.5 3.5 15 4 12 6v14.5"/></symbol>
+    <symbol id="i-juegos" viewBox="0 0 24 24"><path d="M8 5.8h8c3 0 4.5 1.7 5 4.6l1.2 6.8a2.6 2.6 0 0 1-4.4 2.1l-3.1-3.4H9.3l-3.1 3.4a2.6 2.6 0 0 1-4.4-2.1L3 10.4c.5-2.9 2-4.6 5-4.6ZM6 11h4m-2-2v4"/><circle cx="15" cy="12" r=".6"/><circle cx="18" cy="10" r=".6"/></symbol>
+    <symbol id="i-comunidad" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14c2.2.7 4 2 4 5v1"/></symbol>
+    <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+    <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/><path d="M17.3 2.4q.3 3.3 3.3 3.6-3 .3-3.3 3.6Q17 6.3 14 6q3-.3 3.3-3.6Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-compartir" viewBox="0 0 24 24"><circle cx="5" cy="12" r="3"/><circle cx="18.5" cy="5" r="3"/><circle cx="18.5" cy="19" r="3"/><path d="m8 10.6 7.7-4M8 13.4l7.7 4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-ubicacion" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="i-dado" viewBox="0 0 24 24"><g transform="rotate(14 12 12)"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path stroke-width="2.8" d="M8.2 8.2h.01M15.8 15.8h.01M8.2 15.8h.01M15.8 8.2h.01M12 12h.01"/></g></symbol>
+    <symbol id="i-corazon" viewBox="0 0 24 24"><path d="M20.5 5.8a5.5 5.5 0 0 0-7.9 0l-.6.7-.6-.7a5.5 5.5 0 0 0-7.9 0c-2.3 2.4-2 6.1.2 8.3l8.3 7.6 8.3-7.6c2.2-2.2 2.5-5.9.2-8.3Z"/></symbol>
+    <symbol id="i-todos" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M3.5 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-abrir" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m10 8.3 5.7 3.7-5.7 3.7Z" fill="currentColor" stroke-width="1"/></symbol>
+    <symbol id="i-estrella" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.6 8.3 3.6 10.7 11 12-7.4 1.3-9.4 3.7-11 12C10.4 15.7 8.4 13.3 1 12 8.4 10.7 10.4 8.3 12 0Z"/></symbol>
+    <symbol id="i-pausa" viewBox="0 0 24 24"><path stroke-width="3.3" d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+    <symbol id="i-enlace" viewBox="0 0 24 24"><path d="m10 14 4-4m-2.5-3 3-3a4.2 4.2 0 0 1 6 6l-3 3m-5 4-3 3a4.2 4.2 0 0 1-6-6l3-3"/></symbol>
+    <symbol id="i-premio" viewBox="0 0 24 24"><path d="M6.5 3h11v5a5.5 6 0 0 1-11 0ZM6 5H2v1a5 5 0 0 0 5 5m11-6h4v1a5 5 0 0 1-5 5m-5 3v4m-5 3h10l-1-2H8Z"/></symbol>
+  </svg>
+
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="ancho barra">
+
+      <!-- ENCABEZADO CON NOMBRE DE LA AUTORA -->
+      <a href="#inicio" class="marca">
+        <img src="imagenes/libro.svg" width="50" height="48" alt="">
+        <span class="marca-texto">
+          <strong>Raíces de Loja</strong>
+          <br><small>Autora: Maren Sofía Hidalgo Romero</small><br> 
+        </span>
+      </a>
+
+      <nav id="menu" aria-label="Principal">
+        <a href="#inicio" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-inicio"></use></svg>Inicio</a>
+        <a href="#biblioteca"><svg class="icono" aria-hidden="true"><use href="#i-libro"></use></svg>Biblioteca</a>
+        <a href="#juegos"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Juegos</a>
+        <a href="#comunidad"><svg class="icono" aria-hidden="true"><use href="#i-comunidad"></use></svg>Comunidad</a>
+      </nav>
+
+      <div class="acciones">
+        <button id="dark-toggle" class="redondo" aria-label="Activar modo oscuro" title="Activar modo oscuro"><svg class="icono" aria-hidden="true"><use href="#i-luna"></use></svg><svg class="icono" aria-hidden="true"><use href="#i-sol"></use></svg></button>
+        <button id="btn-compartir" class="redondo" aria-label="Compartir página" title="Compartir página"><svg class="icono" aria-hidden="true"><use href="#i-compartir"></use></svg></button>
+        <button id="menu-toggle" class="redondo" aria-label="Menú de navegación" aria-controls="menu" aria-expanded="false"><svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg></button>
+      </div>
+    </div>
+    <div id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- CONTENIDO ORIGINAL DE LA PÁGINA -->
+  <main id="contenido" tabindex="-1">
+
+    <div id="portada" class="pagina">
+      <section id="inicio" aria-labelledby="titulo-inicio">
+        <div class="ilustracion">
+          <img src="imagenes/portada.webp" width="1983" height="793" fetchpriority="high" alt="Un pueblo andino iluminado por la luna nace de las páginas de un libro abierto.">
+          <svg class="destellos" viewBox="0 0 1983 793" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="resplandor">
+                <stop stop-color="#fffbd3"/>
+                <stop offset=".35" stop-color="#ffda66" stop-opacity=".74"/>
+                <stop offset="1" stop-color="#ffad13" stop-opacity="0"/>
+              </radialGradient>
+              <g id="chispa">
+                <circle r="40" fill="url(#resplandor)"/>
+                <path d="M0-33Q2-2 26 0Q2 2 0 33Q-2 2-26 0Q-2-2 0-33" fill="#fff8ce"/>
+              </g>
+            </defs>
+            <g transform="translate(854 149)"><use href="#chispa"/></g>
+            <g transform="translate(835 250)"><use href="#chispa"/></g>
+            <g transform="translate(891 346)"><use href="#chispa"/></g>
+            <g transform="translate(1800 125)"><use href="#chispa"/></g>
+            <g transform="translate(1856 251)"><use href="#chispa"/></g>
+          </svg>
+          <div class="luciernagas" aria-hidden="true"></div>
+        </div>
+
+        <div class="ancho bienvenida">
+          <p class="lugar"><svg class="icono" aria-hidden="true"><use href="#i-ubicacion"></use></svg> Loja, Ecuador <span></span><svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg></p>
+          <h1 id="titulo-inicio">Cuentos de<br><em>nuestra tierra</em></h1>
+          <p class="intro">Descubre las leyendas y tradiciones de nuestra comunidad a través de libros, videos y juegos.</p>
+          <div class="botonera">
+            <a href="#biblioteca" class="boton dorado"><svg class="icono" aria-hidden="true"><use href="#i-libro"></use></svg>Explorar cuentos</a>
+            <button id="sorpresa" class="boton cristal"><svg class="icono" aria-hidden="true"><use href="#i-dado"></use></svg>Sorpréndeme</button>
+          </div>
+        </div>
+
+        <button id="animacion" class="redondo" aria-label="Pausar animación" title="Pausar animación"><svg class="icono" aria-hidden="true"><use href="#i-pausa"></use></svg><svg class="icono" aria-hidden="true"><use href="#i-play"></use></svg></button>
+        <div class="papel" aria-hidden="true"></div>
+      </section>
+
+      <section id="biblioteca" class="ancho" aria-labelledby="titulo-biblioteca">
+        <div class="encabezado">
+          <h2 id="titulo-biblioteca" tabindex="-1">Nuestra biblioteca<span class="brillos" aria-hidden="true"><svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg></span></h2>
+          <div class="filtros" role="group" aria-label="Filtrar cuentos">
+            <button aria-pressed="true" id="todos"><svg class="icono" aria-hidden="true"><use href="#i-todos"></use></svg>Todos</button>
+            <button aria-pressed="false" id="favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg>Favoritos</button>
+          </div>
+        </div>
+
+        <div class="coleccion">
+          <article class="tarjeta naun" data-cuento="cuento-principal">
+            <a href="#cuento-principal" class="portadilla">
+              <img width="960" height="640" src="imagenes/cuento-naun.webp" alt="">
+              <span class="cinta" aria-hidden="true">01</span>
+              <h3>Naún Briones</h3>
+            </a>
+            <button class="guardar redondo" aria-label="Favorito · Naún Briones" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+            <p>El jinete de Cangonamá recorre las montañas para ayudar a quienes más lo necesitan.</p>
+            <div class="pie-tarjeta">
+              <a href="#cuento-principal">Abrir cuento <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+              <button data-video="cuento-principal" aria-label="Ver video de Naún Briones"><svg class="icono" aria-hidden="true"><use href="#i-video"></use></svg>Video</button>
+            </div>
+          </article>
+
+          <article class="tarjeta marcela" data-cuento="cuento1">
+            <a href="#cuento1" class="portadilla">
+              <img width="960" height="640" src="imagenes/cuento-marcela.webp" alt="">
+              <span class="cinta" aria-hidden="true">02</span>
+              <h3>La bruja Marcela</h3>
+            </a>
+            <button class="guardar redondo" aria-label="Favorito · La bruja Marcela" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+            <p>Entre la neblina, un farol guía a los viajeros por un camino que nunca olvidarán.</p>
+            <div class="pie-tarjeta">
+              <a href="#cuento1">Abrir cuento <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+              <button data-video="cuento1" aria-label="Ver video de La bruja Marcela"><svg class="icono" aria-hidden="true"><use href="#i-video"></use></svg>Video</button>
+            </div>
+          </article>
+
+          <article class="tarjeta punzara" data-cuento="cuento2">
+            <a href="#cuento2" class="portadilla">
+              <img width="960" height="640" src="imagenes/cuento-punzara.webp" alt="">
+              <span class="cinta" aria-hidden="true">03</span>
+              <h3>El lago encantado de Punzara</h3>
+            </a>
+            <button class="guardar redondo" aria-label="Favorito · El lago encantado de Punzara" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+            <p>Una tormenta transforma la vertiente donde María lava la ropa en un misterioso lago.</p>
+            <div class="pie-tarjeta">
+              <a href="#cuento2">Abrir cuento <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+              <button data-video="cuento2" aria-label="Ver video de El lago encantado de Punzara"><svg class="icono" aria-hidden="true"><use href="#i-video"></use></svg>Video</button>
+            </div>
+          </article>
+
+          <article class="tarjeta maria" data-cuento="cuento3">
+            <a href="#cuento3" class="portadilla">
+              <img width="960" height="640" src="imagenes/cuento-maria.webp" alt="">
+              <span class="cinta" aria-hidden="true">04</span>
+              <h3>La Loca María</h3>
+            </a>
+            <button class="guardar redondo" aria-label="Favorito · La Loca María" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+            <p>Con sus atados al hombro, María deja una huella en las calles y en la memoria de Loja.</p>
+            <div class="pie-tarjeta">
+              <a href="#cuento3">Abrir cuento <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+              <button data-video="cuento3" aria-label="Ver video de La Loca María"><svg class="icono" aria-hidden="true"><use href="#i-video"></use></svg>Video</button>
+            </div>
+          </article>
+        </div>
+
+        <div id="vacio" role="status" hidden>
+          <svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg>
+          <h3>Aún no tienes favoritos</h3>
+          <p>Usa el corazón de cada cuento para guardarlo aquí.</p>
+          <button class="boton dorado" id="ver-todos">Ver todos los cuentos</button>
+        </div>
+      </section>
+    </div>
+
+    <article id="cuento-principal" class="pagina cuento ancho naun">
+      <div class="renglon">
+        <a href="#biblioteca" class="volver"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Volver a la biblioteca</a>
+        <button class="guardar redondo" data-cuento="cuento-principal" aria-label="Favorito · Naún Briones" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+      </div>
+      <div class="ficha">
+        <div>
+          <span class="etiqueta">Cuento 01 <svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg></span>
+          <h1>Naún Briones</h1>
+          <p>Nacido en Cangonamá, en las montañas de Loja, Naún Briones creció viendo las injusticias que sufrían las familias campesinas a principios del siglo XX. Lejos de quedarse de brazos cruzados, decidió enfrentar los abusos de los hacendados y recorrer los caminos del sur del Ecuador defendiendo a los más humildes.</p>
+          <p>Por repartir alimentos, ropa y apoyo entre quienes más lo necesitaban, el pueblo lo bautizó como «el amigo que siempre ayuda» y lo convirtió en una leyenda. Su historia de valentía y solidaridad sigue viva en los relatos, las coplas y la memoria de toda la gente lojana.</p>
+          <div class="botonera">
+            <a class="boton dorado leer" href="#libro-naun"><svg class="icono" aria-hidden="true"><use href="#i-libro"></use></svg>Leer el libro</a>
+            <a class="boton secundario" href="#juego1"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar</a>
+          </div>
+        </div>
+        <div class="audiovisual">
+          <div class="video-yt" data-yt="CjsvvpZrxBE" data-titulo="Naún Briones">
+            <a class="yt-portada" href="https://www.youtube.com/watch?v=CjsvvpZrxBE" target="_blank" rel="noopener" aria-label="Reproducir video de Naún Briones">
+              <img src="imagenes/cuento-naun.webp" alt="" width="960" height="640" loading="lazy">
+              <span><svg class="icono" aria-hidden="true"><use href="#i-play"></use></svg>Ver video</span>
+            </a>
+          </div>
+          <a class="externo" href="https://www.youtube.com/watch?v=CjsvvpZrxBE" rel="noopener" target="_blank">Ver en YouTube <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+      </div>
+      <section class="libro" id="libro-naun">
+        <div class="renglon">
+          <h2>Libro digital</h2>
+          <a class="externo" href="https://heyzine.com/flip-book/3f7fbccb06.html" target="_blank" rel="noopener">Abrir en otra pestaña <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+        <iframe data-src="https://heyzine.com/flip-book/3f7fbccb06.html" title="Libro digital de Naún Briones" loading="lazy" allowfullscreen></iframe>
+      </section>
+      <div class="renglon otro">
+        <a class="volver" href="#biblioteca"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Biblioteca</a>
+        <a class="siguiente" href="#cuento1">La bruja Marcela <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+      </div>
+    </article>
+
+    <article id="cuento1" class="pagina cuento ancho marcela">
+      <div class="renglon">
+        <a href="#biblioteca" class="volver"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Volver a la biblioteca</a>
+        <button class="guardar redondo" data-cuento="cuento1" aria-label="Favorito · La bruja Marcela" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+      </div>
+      <div class="ficha">
+        <div>
+          <span class="etiqueta">Cuento 02 <svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg></span>
+          <h1>La bruja Marcela</h1>
+          <p>En los senderos neblinosos de la sierra ecuatoriana, la Bruja Marcela aparecía por las noches con su farol para perder en el monte a los viajeros codiciosos.</p>
+          <p>Desde entonces, su leyenda recorre los pueblos recordando que la naturaleza tiene quien la proteja y enseñando a caminar siempre con respeto y humildad.</p>
+          <div class="botonera">
+            <a class="boton dorado leer" href="#libro-marcela"><svg class="icono" aria-hidden="true"><use href="#i-libro"></use></svg>Leer el libro</a>
+            <a class="boton secundario" href="#juego4"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar</a>
+          </div>
+        </div>
+        <div class="audiovisual">
+          <div class="video-yt" data-yt="82XIRCXiOyE" data-titulo="La bruja Marcela">
+            <a class="yt-portada" href="https://www.youtube.com/watch?v=82XIRCXiOyE" target="_blank" rel="noopener" aria-label="Reproducir video de La bruja Marcela">
+              <img src="imagenes/cuento-marcela.webp" alt="" width="960" height="640" loading="lazy">
+              <span><svg class="icono" aria-hidden="true"><use href="#i-play"></use></svg>Ver video</span>
+            </a>
+          </div>
+          <a class="externo" href="https://www.youtube.com/watch?v=Wn7tSV-1EZg" rel="noopener" target="_blank">Ver en YouTube <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+      </div>
+      <section class="libro" id="libro-marcela">
+        <div class="renglon">
+          <h2>Libro digital</h2>
+          <a class="externo" href="https://heyzine.com/flip-book/c9ea797ac8.html" target="_blank" rel="noopener">Abrir en otra pestaña <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+        <iframe data-src="https://heyzine.com/flip-book/c9ea797ac8.html" title="Libro digital de La bruja Marcela" loading="lazy" allowfullscreen></iframe>
+      </section>
+      <div class="renglon otro">
+        <a class="volver" href="#biblioteca"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Biblioteca</a>
+        <a class="siguiente" href="#cuento2">El lago encantado de Punzara <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+      </div>
+    </article>
+
+    <article id="cuento2" class="pagina cuento ancho punzara">
+      <div class="renglon">
+        <a href="#biblioteca" class="volver"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Volver a la biblioteca</a>
+        <button class="guardar redondo" data-cuento="cuento2" aria-label="Favorito · El lago encantado de Punzara" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+      </div>
+      <div class="ficha">
+        <div>
+          <span class="etiqueta">Cuento 03 <svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg></span>
+          <h1>El lago encantado de Punzara</h1>
+          <p>En el tradicional barrio de Punzara, al sur de Loja, una niña llamada María desobedeció la antigua costumbre de guardar recogimiento en Viernes Santo y acudió a lavar ropa a la vertiente del sector. En medio de aquella fecha sagrada, una repentina tormenta transformó el pequeño manantial en una laguna profunda y silenciosa donde la joven desapareció.</p>
+          <p>Desde entonces, el lugar es recordado con respeto como la Laguna Encantada de Punzara, un rincón lleno de misterio y tranquilidad custodiado por la naturaleza. Su historia sigue viva en la tradición oral lojana como una enseñanza sobre la importancia de honrar las costumbres y respetar los tiempos sagrados.</p>
+          <div class="botonera">
+            <a class="boton dorado leer" href="#libro-punzara"><svg class="icono" aria-hidden="true"><use href="#i-libro"></use></svg>Leer el libro</a>
+            <a class="boton secundario" href="#juego2"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar</a>
+          </div>
+        </div>
+        <div class="audiovisual">
+          <div class="video-yt" data-yt="bZkZw7W9u2I" data-titulo="El lago encantado de Punzara">
+            <a class="yt-portada" href="https://www.youtube.com/watch?v=bZkZw7W9u2I" target="_blank" rel="noopener" aria-label="Reproducir video de El lago encantado de Punzara">
+              <img src="imagenes/cuento-punzara.webp" alt="" width="960" height="640" loading="lazy">
+              <span><svg class="icono" aria-hidden="true"><use href="#i-play"></use></svg>Ver video</span>
+            </a>
+          </div>
+          <a class="externo" href="https://www.youtube.com/watch?v=bZkZw7W9u2I" rel="noopener" target="_blank">Ver en YouTube <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+      </div>
+      <section class="libro" id="libro-punzara">
+        <div class="renglon">
+          <h2>Libro digital</h2>
+          <a class="externo" href="https://heyzine.com/flip-book/c0281fc9c2.html" target="_blank" rel="noopener">Abrir en otra pestaña <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+        <iframe data-src="https://heyzine.com/flip-book/c0281fc9c2.html" title="Libro digital de El lago encantado de Punzara" loading="lazy" allowfullscreen></iframe>
+      </section>
+      <div class="renglon otro">
+        <a class="volver" href="#biblioteca"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Biblioteca</a>
+        <a class="siguiente" href="#cuento3">La Loca María <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+      </div>
+    </article>
+
+    <article id="cuento3" class="pagina cuento ancho maria">
+      <div class="renglon">
+        <a href="#biblioteca" class="volver"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Volver a la biblioteca</a>
+        <button class="guardar redondo" data-cuento="cuento3" aria-label="Favorito · La Loca María" aria-pressed="false" title="Guardar en favoritos"><svg class="icono" aria-hidden="true"><use href="#i-corazon"></use></svg></button>
+      </div>
+      <div class="ficha">
+        <div>
+          <span class="etiqueta">Cuento 04 <svg class="icono" aria-hidden="true"><use href="#i-estrella"></use></svg></span>
+          <h1>La Loca María</h1>
+          <p>En las antiguas calles de Loja, la Loca María recorría los barrios cargando sus inseparables atados y conversando consigo misma, convirtiéndose en un personaje inolvidable de la ciudad.</p>
+          <p>Aunque muchos curiosos la observaban a su paso, su historia quedó en la memoria lojana como un símbolo de nostalgia y una enseñanza sobre el respeto y la solidaridad hacia cada persona.</p>
+          <div class="botonera">
+            <a class="boton dorado leer" href="#libro-maria"><svg class="icono" aria-hidden="true"><use href="#i-libro"></use></svg>Leer el libro</a>
+            <a class="boton secundario" href="#juego3"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar</a>
+          </div>
+        </div>
+        <div class="audiovisual">
+          <div class="video-yt" data-yt="KymT_QuskzU" data-titulo="La Loca María">
+            <a class="yt-portada" href="https://www.youtube.com/watch?v=KymT_QuskzU" target="_blank" rel="noopener" aria-label="Reproducir video de La Loca María">
+              <img src="imagenes/cuento-maria.webp" alt="" width="960" height="640" loading="lazy">
+              <span><svg class="icono" aria-hidden="true"><use href="#i-play"></use></svg>Ver video</span>
+            </a>
+          </div>
+          <a class="externo" href="https://www.youtube.com/watch?v=KymT_QuskzU" rel="noopener" target="_blank">Ver en YouTube <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+      </div>
+      <section class="libro" id="libro-maria">
+        <div class="renglon">
+          <h2>Libro digital</h2>
+          <a class="externo" href="https://online.fliphtml5.com/idqqc/jtvn/" target="_blank" rel="noopener">Abrir en otra pestaña <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+        </div>
+        <iframe data-src="https://online.fliphtml5.com/idqqc/jtvn/" title="Libro digital de La Loca María" loading="lazy" allowfullscreen></iframe>
+      </section>
+      <div class="renglon otro">
+        <a class="volver" href="#biblioteca"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Biblioteca</a>
+        <a class="siguiente" href="#cuento-principal">Naún Briones <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+      </div>
+    </article>
+
+    <section class="pagina ancho interiores" id="juegos">
+      <div id="salon">
+        <div class="primeraparte">
+          <span class="etiqueta"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg> Juegos de memoria</span>
+          <h1>Juega con los cuentos</h1>
+          <p>Elige una historia y encuentra sus seis parejas. Cada pareja vale un punto.</p>
+        </div>
+        <div id="menu-juegos" class="coleccion">
+          <article class="tarjeta naun">
+            <a href="#juego1" class="portadilla">
+              <img src="imagenes/cuento-naun.webp" alt="" width="960" height="640" loading="lazy">
+              <h2>Aventura con Naún Briones</h2>
+            </a>
+            <p>Ayuda al jinete a reunir sus tesoros.</p>
+            <div class="pie-tarjeta"><a href="#juego1"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a></div>
+          </article>
+          <article class="tarjeta marcela">
+            <a href="#juego4" class="portadilla">
+              <img src="imagenes/cuento-marcela.webp" alt="" width="960" height="640" loading="lazy">
+              <h2>El jardín de la bruja Marcela</h2>
+            </a>
+            <p>Reúne las plantas medicinales del jardín de Marcela.</p>
+            <div class="pie-tarjeta"><a href="#juego4"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a></div>
+          </article>
+          <article class="tarjeta punzara">
+            <a href="#juego2" class="portadilla">
+              <img src="imagenes/cuento-punzara.webp" alt="" width="960" height="640" loading="lazy">
+              <h2>El lago encantado de Punzara</h2>
+            </a>
+            <p>Descubre las parejas escondidas en la laguna.</p>
+            <div class="pie-tarjeta"><a href="#juego2"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a></div>
+          </article>
+          <article class="tarjeta maria">
+            <a href="#juego3" class="portadilla">
+              <img src="imagenes/cuento-maria.webp" alt="" width="960" height="640" loading="lazy">
+              <h2>El paseo de la Loca María</h2>
+            </a>
+            <p>Recoge flores, faroles y recuerdos junto a María.</p>
+            <div class="pie-tarjeta"><a href="#juego3"><svg class="icono" aria-hidden="true"><use href="#i-juegos"></use></svg>Jugar <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a></div>
+          </article>
+        </div>
+        <section id="panel-puntos">
+          <div><svg class="icono" aria-hidden="true"><use href="#i-premio"></use></svg><h2>Mis récords</h2><p><strong id="puntos-display">0</strong> de 24 puntos</p></div>
+          <ol id="ranking-lista"></ol>
+        </section>
+      </div>
+      <div id="zona-juego" hidden>
+        <a href="#juegos" class="volver"><svg class="icono izq" aria-hidden="true"><use href="#i-flecha"></use></svg>Volver a los juegos</a>
+        <iframe id="frame-juego" title="Juego de memoria"></iframe>
+      </div>
+    </section>
+
+    <div class="pagina ancho interiores" id="comunidad">
+      <nav class="local" aria-label="Nuestra comunidad">
+        <a href="#comunidad">Cangonamá</a>
+        <a href="#unidad-educativa">El Calasanz</a>
+      </nav>
+      <section id="parroquia">
+        <div class="primeraparte">
+          <h1>La parroquia Cangonamá</h1>
+          <p>Ubicada en el cantón Paltas, provincia de Loja, Cangonamá es una tierra de paisajes montañosos, clima templado y profundas raíces históricas que conservan la identidad y las tradiciones de su gente.</p>
+        </div>
+        <div class="bloque">
+          <div class="texto">
+            <h2>Ubicación</h2>
+            <p>Cangonamá pertenece al cantón Paltas, en la provincia de Loja. Se constituyó como parroquia el 29 de mayo de 1861 y es una de las parroquias rurales más antiguas del sector.</p>
+            <p>Sus habitantes, entre 1.200 y 2.000 personas, se dedican principalmente a la agricultura y la ganadería. Las celebraciones y tradiciones de la comunidad conservan la memoria de sus familias.</p>
+          </div>
+          <img src="imagenes/paltas.webp" alt="Escudo del cantón Paltas" class="imagen-principal" width="225" height="225" decoding="async" loading="lazy" />
+        </div>
+        <div class="bloque">
+          <img src="imagenes/escudo-cangonama.webp" alt="Escudo de la parroquia Cangonamá" class="imagen-principal" width="447" height="447" loading="lazy" decoding="async" />
+          <div class="texto">
+            <h2>Escudo de la parroquia Cangonamá</h2>
+            <p>El escudo de la parroquia Cangonamá es un símbolo que representa la identidad, historia y valores de su pueblo. En sus elementos se reflejan la riqueza natural, la agricultura y ganadería como principales actividades económicas, así como el esfuerzo y trabajo de sus habitantes. Los colores y figuras del escudo simbolizan el amor por la tierra, la unidad comunitaria y el respeto por las tradiciones, destacando a Cangonamá como una parroquia con profundas raíces culturales y un fuerte sentido de pertenencia.</p>
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="texto">
+            <h2>Turismo</h2>
+            <p>El turismo en Cangonamá está ligado a su historia y memoria cultural, destacándose la figura de Naún Briones, un personaje histórico muy conocido en la provincia de Loja. Naún Briones fue un líder popular que defendió a los campesinos y es recordado como un símbolo de rebeldía, justicia social y valentía.</p>
+            <p>En Cangonamá se encuentra una estatua en su honor, la cual se ha convertido en un atractivo turístico y cultural, visitado por estudiantes, investigadores y turistas que desean conocer más sobre su legado. Este monumento no solo embellece la parroquia, sino que también fortalece la identidad local y promueve el interés por la historia y tradiciones de Cangonamá.</p>
+          </div>
+          <img src="imagenes/naun.webp" alt="Estatua de Naún Briones en Cangonamá" class="imagen-principal" width="434" height="707" loading="lazy" decoding="async" />
+        </div>
+        <div class="primeraparte">
+          <h2>Cangonamá en el mapa</h2>
+          <p>Explora el lugar donde nació la leyenda de Naún Briones.</p>
+        </div>
+        <div class="contenedor-mapa">
+          <iframe
+            data-src="https://maps.google.com/maps?q=Cangonama,+Paltas,+Loja,+Ecuador&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+            title="Mapa de Cangonamá, Paltas, Loja"
+            width="100%" height="350" loading="lazy" allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <a class="externo" href="https://maps.google.com/maps?q=Cangonama,+Paltas,+Loja,+Ecuador" target="_blank" rel="noopener">Ver en Google Maps <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+      </section>
+
+      <section id="unidad-educativa">
+        <div class="primeraparte">
+          <h1>Unidad Educativa Fiscomisional "El Calasanz"</h1>
+          <p>Fundada como Unidad Educativa Fiscomisional en el año 2000, es regentada por la Orden Religiosa de las Escuelas Pías (Padres Escolapios), institución con más de cuatro siglos de tradición educativa a nivel mundial que llegó a la ciudad de Loja en 1996 para dedicarse por entero a la educación de la niñez y la juventud.</p>
+          <p>Se ha consolidado como una institución con altos estándares de calidad educativa, certificada por ICONTEC ISO 9001. Aprender a Conocer, Convivir, Hacer y Ser son los pilares de nuestro proyecto educativo siguiendo el carisma de San José de Calasanz: <em>“amar con amor ordenado a los niños, niñas y jóvenes, de tal forma que, desde sus más tiernos años, aprendan a vivir rectamente, a construir su propia felicidad y a participar en la transformación de la sociedad”</em>.</p>
+        </div>
+        <div class="bloque">
+          <div class="texto">
+            <h2>Misión</h2>
+            <p>Nosotros, escolapios, religiosos y laicos, «cooperadores de la verdad», como San José de Calasanz nos sentimos enviados por Cristo y la Iglesia a evangelizar educando, desde la primera infancia, a los niños y jóvenes, especialmente pobres, mediante la integración de Fe y Cultura (Piedad y Letras), para renovar la Iglesia y transformar la sociedad según los valores del Evangelio, creando fraternidad.</p>
+            <p>Hemos recibido para ello un carisma que viene de Dios, una historia, una espiritualidad y una pedagogía propias, personas en comunión, escuelas e instituciones específicas, que nos permiten hacer presentes a Jesús Maestro y la Maternidad de su Iglesia a los pequeños.</p>
+          </div>
+          <img src="imagenes/mision-colegio.webp" alt="Misión de la Unidad Educativa Fiscomisional El Calasanz" class="imagen-principal" width="980" height="551" loading="lazy" decoding="async" />
+        </div>
+        <div class="bloque">
+          <img src="imagenes/vision-colegio.webp" alt="Visión de la Unidad Educativa Fiscomisional El Calasanz" class="imagen-principal" width="692" height="519" loading="lazy" decoding="async" />
+          <div class="texto">
+            <h2>Visión</h2>
+            <p>La Unidad Educativa Fiscomisional Calasanz – Loja, desde la Piedad y las Letras, logrará que los alumnos sean felices, excelentes estudiantes, seres humanos rectos e íntegros, personas que viviendo su vocación aporten al cambio social y al cuidado y preservación del mundo; pero, sobre todo, llevarán en su ser el rostro amado del más bello de los hombres: Jesucristo, nuestro Maestro, nuestro Hermano y nuestro Amigo. Ese es nuestro más alto sueño y nuestro más elevado ideal.</p>
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="texto">
+            <h2>Ideario Institucional</h2>
+            <p>En la Unidad Educativa Fiscomisional Calasanz – Loja:</p>
+            <ol>
+              <li>Educamos en Piedad y Letras.</li>
+              <li>Anunciamos y transformamos a la luz del Evangelio.</li>
+              <li>Formamos estudiantes justos, innovadores, solidarios y corresponsables con el medio ambiente.</li>
+              <li>Somos maestros cooperadores de la Verdad.</li>
+              <li>Utilizamos métodos sencillos y prácticos.</li>
+              <li>Promovemos un ambiente cristiano y de convivencia armónica.</li>
+              <li>Caminamos juntos hacia la excelencia.</li>
+              <li>Acompañamos para la mejora continua.</li>
+            </ol>
+          </div>
+          <img src="imagenes/calasanz-ideario.webp" alt="Ideario Institucional Calasanz" class="imagen-principal" width="800" height="1080" loading="lazy" decoding="async" />
+        </div>
+        <div class="bloque">
+          <img src="imagenes/calasanz.webp" alt="Objetivos Estratégicos y Finalidad" class="imagen-principal" width="432" height="428" loading="lazy" decoding="async" />
+          <div class="texto">
+            <h2>Objetivos Estratégicos: Nuestra Finalidad</h2>
+            <p>El proceso educativo calasancio pretende fundamentalmente amar con amor ordenado a los niños y a los jóvenes, de tal forma que desde sus más tiernos años aprendan a vivir rectamente, a construir su propia felicidad y a participar en la transformación de la sociedad.</p>
+            <p>Una educación entendida de tal manera supone una verdadera preocupación por salvar integralmente la persona de cada niño y de cada joven, para que desarrollen todas las potencialidades y capacidades que Dios les dio, y para que sus vidas se asemejen a la preciosa vida de Nuestro Señor Jesucristo. Esto lo procuramos realizar mediante los cuatro pilares de la educación propuestos por la UNESCO, los cuales coinciden con los objetivos de la Educación Calasancia.</p>
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="texto">
+            <h2>Política Provincial de Calidad Calasancia</h2>
+            <p>La Provincia Nazaret de la Orden de las Escuelas Pías evangeliza educando desde la primera infancia, a través de sus colegios e instituciones de educación formal, integrando fe y cultura (Piedad y Letras), legado de San José de Calasanz; para ello garantizamos:</p>
+            <ul>
+              <li>La excelencia en la prestación del servicio educativo a partir de los elementos de la identidad calasancia, la atención y la satisfacción a nuestras partes interesadas.</li>
+              <li>La aplicación de herramientas de gestión en nuestros procesos, cumpliendo la normatividad legal vigente, las disposiciones institucionales y los requisitos de la norma ISO 9001:2015.</li>
+              <li>Una cultura de mejoramiento continuo en todos los procesos.</li>
+            </ul>
+          </div>
+          <img src="imagenes/calasanz-calidad.webp" alt="Política de Calidad Calasancia" class="imagen-principal" width="1000" height="707" loading="lazy" decoding="async" />
+        </div>
+        <div class="bloque">
+          <img src="imagenes/calasanz-primaria.webp" alt="Oferta Académica Primaria Calasanz" class="imagen-principal" width="1000" height="707" loading="lazy" decoding="async" />
+          <div class="texto">
+            <h2>Oferta Académica – Primaria</h2>
+            <p>La Unidad Educativa Fiscomisional Calasanz ofrece una formación integral a niños y niñas, combinando los estándares de calidad y el diseño curricular propuestos por el Ministerio de Educación con los principios y valores de la Pedagogía Calasancia.</p>
+            <p><strong>Jornada Matutina – Educación General Básica</strong> (Plan de estudios conforme al Acuerdo Nro. MINEDUC-MINEDUC-2023-00008-A):</p>
+            <ol>
+              <li><strong>Subnivel Preparatoria:</strong> 1.er grado.</li>
+              <li><strong>Básica Elemental:</strong> 2.do a 4.to grado.</li>
+              <li><strong>Básica Media:</strong> 5.to a 7.mo grado.</li>
+            </ol>
+            <p>Además, el plan de estudios contempla asignaturas especiales que complementan la formación integral: <strong>Danza y Oración</strong>, junto con <strong>Convivencias de Formación Humana</strong>.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="ancho">
+      <div class="pie-columnas">
+        <section class="creditos">
+          <h2>Cuentos de nuestra comunidad</h2>
+          <p>Cuentos, costumbres, tradiciones y saberes para la interculturalidad en instituciones educativas.</p>
+          <p>Autora · Maren Sofía Hidalgo Romero<br><a href="mailto:maren.hidalgo@unl.edu.ec">maren.hidalgo@unl.edu.ec</a></p>
+        </section>
+        <section>
+          <div class="instituciones">
+            <img src="imagenes/logo-unl.webp" alt="Universidad Nacional de Loja" width="420" height="299" loading="lazy">
+            <img src="imagenes/CALASANZ_LOJA.svg" alt="Unidad Educativa Fiscomisional Calasanz" width="349" height="116" loading="lazy">
+          </div>
+          <p>Carrera de Pedagogía de las Ciencias Experimentales Informática</p>
+        </section>
+        <section>
+          <h2>Universidad Nacional de Loja</h2>
+          <p>Ciudad Universitaria Guillermo Falconí<br>Loja, Ecuador · <a href="https://www.openstreetmap.org/?mlat=-4.03364&amp;mlon=-79.20311#map=17/-4.03364/-79.20311" target="_blank" rel="noopener noreferrer">Ver mapa</a></p>
+          <p><a href="tel:072593550">07 2593550</a> · Opción 1 presencial, 2 a distancia<br><a href="mailto:comunicacion@unl.edu.ec">comunicacion@unl.edu.ec</a></p>
+        </section>
+      </div>
+      <div class="derechos">© 2025 Universidad Nacional de Loja. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <dialog id="modal-compartir" aria-labelledby="titulo-compartir">
+    <form method="dialog">
+      <h2 id="titulo-compartir">Compartir</h2>
+      <button class="redondo" aria-label="Cerrar"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg></button>
+    </form>
+    <div class="redes">
+      <a target="_blank" rel="noopener" id="whatsapp">WhatsApp <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+      <a target="_blank" rel="noopener" id="facebook">Facebook <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+      <a target="_blank" rel="noopener" id="twitter">X / Twitter <svg class="icono" aria-hidden="true"><use href="#i-abrir"></use></svg></a>
+    </div>
+    <input type="text" readonly aria-label="Enlace de esta página">
+    <button class="boton dorado" id="copiar"><svg class="icono" aria-hidden="true"><use href="#i-enlace"></use></svg> Copiar enlace</button>
+    <p role="status"></p>
+  </dialog>
+
+  <aside id="reproductor-flotante" aria-label="Reproductor flotante" hidden>
+    <div id="yt-flotante"></div>
+    <div class="flotante-info">
+      <span id="titulo-flotante"></span>
+      <button class="redondo" aria-label="Cerrar video"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg></button>
+    </div>
+  </aside>
+
+  <button type="button" id="btn-arriba" aria-label="Volver arriba" class="redondo" hidden><svg class="icono arriba" aria-hidden="true"><use href="#i-flecha"></use></svg></button>
+
+  <script src="cuentos.js?v=3"></script>
+</body>
+</html>

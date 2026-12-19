@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juego de memoria · Aventura con Naún Briones</title>
+  <link rel="icon" href="imagenes/libro.svg">
+  <link rel="stylesheet" href="memoria.css">
+</head>
+<body data-juego="juego1">
+  <div class="contenedor">
+    <header>
+      <button type="button" id="sonido" title="Desactivar sonido" aria-label="Desactivar sonido">🔊</button>
+      <h1>Aventura con Naún Briones</h1>
+      <p>Destapa dos cartas y encuentra las seis parejas.</p>
+    </header>
+    <div id="estrellas" aria-label="Parejas encontradas"></div>
+    <main id="tablero" aria-label="Cartas de memoria"></main>
+    <div class="barra">
+      <div id="mensaje" role="status"></div>
+      <button type="button" id="reiniciar">Mezclar de nuevo</button>
+    </div>
+  </div>
+
+  <dialog aria-labelledby="victoria">
+    <span class="trofeo" aria-hidden="true">🏆</span>
+    <h2 id="victoria">¡Muy bien!</h2>
+    <p>¡Ayudaste a Naún Briones a encontrar todos sus tesoros!</p>
+    <button type="button" id="repetir">Jugar otra vez</button>
+  </dialog>
+  <script>
+const elementosCuento = [
+  { id: 'caballo', emoji: '🐎', nombre: 'Caballo' },
+  { id: 'sombrero', emoji: '🤠', nombre: 'Sombrero' },
+  { id: 'monedas', emoji: '🪙', nombre: 'Monedas' },
+  { id: 'montana', emoji: '⛰️', nombre: 'Montaña' },
+  { id: 'canasta', emoji: '🧺', nombre: 'Canasta' },
+  { id: 'guitarra', emoji: '🎸', nombre: 'Guitarra' }
+];
+
+const frasesAnimo = [
+  '¡Genial! 🌟',
+  '¡Súper bien! 🎉',
+  '¡Qué buena memoria! 👏',
+  '¡Excelente pareja! 🤠',
+  '¡Sigue así! 🐎'
+];
+
+const tono = 350;
+const colores = ['#ff5252', '#ffb300', '#4caf50', '#40c4ff', '#e040fb'];
+  </script>
+  <script src="memoria.js"></script>
+</body>
+</html>
